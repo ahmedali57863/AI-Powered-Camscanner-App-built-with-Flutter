@@ -1,0 +1,44 @@
+name: smartspend
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The Local Database
+
+  # Hardware Integration
+  image_picker: ^1.2.2
+  
+  # AI & Machine Learning
+  google_mlkit_text_recognition: ^0.14.0
+  google_generative_ai: ^0.4.6
+  
+  # Dashboard Analytics
+  fl_chart: ^1.2.0
+
+  cupertino_icons: ^1.0.8
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  image_cropper: ^12.2.1
+  firebase_core: ^4.7.0
+  cloud_firestore: ^6.3.0
+  firebase_auth: ^6.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+
+  assets:
+    - assets/logo.png
